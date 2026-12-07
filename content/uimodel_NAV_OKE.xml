@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_OKE" info="A kőolajtermék-előállító, kőolajtermék-kereskedő jelentése az orosz kőolajembargó betartásáról" mainDocumentId="NAV_OKE" major="1" minor="9" mukodesiMod="NORMAL" name="NAV_OKE" templateType="single" tipus="VALTOZAS_BEJELENTO" webDefaultLength="4" webInfo="A kőolajtermék-előállító, kőolajtermék-kereskedő jelentése az orosz kőolajembargó betartásáról" webName="NAV_OKE" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_OKE" info="A kőolajtermék-előállító, kőolajtermék-kereskedő jelentése az orosz kőolajembargó betartásáról" mainDocumentId="NAV_OKE" major="1" minor="11" mukodesiMod="NORMAL" name="NAV_OKE" templateType="single" tipus="VALTOZAS_BEJELENTO" webDefaultLength="4" webInfo="A kőolajtermék-előállító, kőolajtermék-kereskedő jelentése az orosz kőolajembargó betartásáról" webName="NAV_OKE" webOnell="false">
     <Form id="NAV_OKE" name="NAV_OKE" webDefaultLength="4" webInfo="A kőolajtermék-előállító, kőolajtermék-kereskedő jelentése az orosz kőolajembargó betartásáról" webName="NAV_OKE">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -9,7 +9,7 @@
             <ATCSIZES size="0MB" sum_size="150MB" rsize="2147483647" rsum_size="157286400"/>
             <ATTACHEMENT id="1" description="Csatolmány" required="0" min_count="0" max_count="0" file_extensions="*"/>
         </Attachements>
-        <DynamicStructure id="120024" maxCount="229977">
+        <DynamicStructure id="120024" maxCount="239976">
             <PartIndex fgId="120024" index="0"/>
         </DynamicStructure>
         <FieldGroup defaultGroup="false" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="G_120004.html" fgroupType="NORMAL" id="120004" name="Azonosító adatok" wId="FG1">
@@ -664,7 +664,7 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120036" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120035" name="Mezőcsoport" wId="FG22">
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120140" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120035" name="Mezőcsoport" wId="FG22">
             <Fid>0CXXXXC50342A</Fid>
             <Fid>0CXXXXC50339A</Fid>
             <Fid>0CXXXXC50340A</Fid>
@@ -684,265 +684,284 @@
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120038" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120036" name="Mezőcsoport" wId="FG23">
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120036" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120140" name="Mezőcsoport" wId="FG23">
+            <Fid>0CXXXXC50346A</Fid>
+            <Fid>0CXXXXC50343A</Fid>
+            <Fid>0CXXXXC50344A</Fid>
+            <Fid>0CXXXXC50345A</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG23_V1">
+                <Field id="0CXXXXC50346A" label="No." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="A11" webLength="4" wId="FG23_V1_F1" calculated="true" default="false" irids="3" maxLength="11" metaType="2"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG23_V2">
+                <Field id="0CXXXXC50343A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B11" webLength="4" wId="FG23_V2_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG23_V3">
+                <Field id="0CXXXXC50344A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D11" webLength="4" wId="FG23_V3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG23_V4">
+                <Field id="0CXXXXC50345A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E11" webLength="4" wId="FG23_V4_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120038" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120036" name="Mezőcsoport" wId="FG24">
             <Fid>0CXXXXC50350A</Fid>
             <Fid>0CXXXXC50347A</Fid>
             <Fid>0CXXXXC50348A</Fid>
             <Fid>0CXXXXC50349A</Fid>
             <EnabledView>HORIZONTAL</EnabledView>
-            <Layout type="GROUP" wId="FG23_G1">
-                <Layout type="INLINE" wId="FG23_G1_I1">
-                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG23_G1_I1_IG1">
-                        <Field id="0CXXXXC50347A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B12" webLength="2" wId="FG23_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            <Layout type="GROUP" wId="FG24_G1">
+                <Layout type="INLINE" wId="FG24_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG24_G1_I1_IG1">
+                        <Field id="0CXXXXC50347A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B12" webLength="2" wId="FG24_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG23_G1_I1_IG2">
-                        <Field id="0CXXXXC50348A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D12" webLength="4" wId="FG23_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG24_G1_I1_IG2">
+                        <Field id="0CXXXXC50348A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D12" webLength="4" wId="FG24_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG23_G1_I1_IG3">
-                        <Field id="0CXXXXC50349A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E12" webLength="6" wId="FG23_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG24_G1_I1_IG3">
+                        <Field id="0CXXXXC50349A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E12" webLength="6" wId="FG24_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120039" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120038" name="Mezőcsoport" wId="FG24">
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120039" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120038" name="Mezőcsoport" wId="FG25">
             <Fid>0CXXXXC50258A</Fid>
             <Fid>0CXXXXC50351A</Fid>
             <Fid>0CXXXXC50256A</Fid>
             <Fid>0CXXXXC50257A</Fid>
             <EnabledView>HORIZONTAL</EnabledView>
-            <Layout type="GROUP" wId="FG24_G1">
-                <Layout type="INLINE" wId="FG24_G1_I1">
-                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG24_G1_I1_IG1">
-                        <Field id="0CXXXXC50351A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B13" webLength="2" wId="FG24_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            <Layout type="GROUP" wId="FG25_G1">
+                <Layout type="INLINE" wId="FG25_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG25_G1_I1_IG1">
+                        <Field id="0CXXXXC50351A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B13" webLength="2" wId="FG25_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG24_G1_I1_IG2">
-                        <Field id="0CXXXXC50256A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D13" webLength="4" wId="FG24_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG25_G1_I1_IG2">
+                        <Field id="0CXXXXC50256A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D13" webLength="4" wId="FG25_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG24_G1_I1_IG3">
-                        <Field id="0CXXXXC50257A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E13" webLength="6" wId="FG24_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG25_G1_I1_IG3">
+                        <Field id="0CXXXXC50257A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E13" webLength="6" wId="FG25_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120040" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120039" name="Mezőcsoport" wId="FG25">
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120040" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120039" name="Mezőcsoport" wId="FG26">
             <Fid>0CXXXXC50262A</Fid>
             <Fid>0CXXXXC50259A</Fid>
             <Fid>0CXXXXC50260A</Fid>
             <Fid>0CXXXXC50261A</Fid>
             <EnabledView>HORIZONTAL</EnabledView>
-            <Layout type="GROUP" wId="FG25_G1">
-                <Layout type="INLINE" wId="FG25_G1_I1">
-                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG25_G1_I1_IG1">
-                        <Field id="0CXXXXC50259A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B14" webLength="2" wId="FG25_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            <Layout type="GROUP" wId="FG26_G1">
+                <Layout type="INLINE" wId="FG26_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG26_G1_I1_IG1">
+                        <Field id="0CXXXXC50259A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B14" webLength="2" wId="FG26_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG25_G1_I1_IG2">
-                        <Field id="0CXXXXC50260A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D14" webLength="4" wId="FG25_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG26_G1_I1_IG2">
+                        <Field id="0CXXXXC50260A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D14" webLength="4" wId="FG26_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG25_G1_I1_IG3">
-                        <Field id="0CXXXXC50261A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E14" webLength="6" wId="FG25_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG26_G1_I1_IG3">
+                        <Field id="0CXXXXC50261A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E14" webLength="6" wId="FG26_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120042" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120040" name="Mezőcsoport" wId="FG26">
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120042" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120040" name="Mezőcsoport" wId="FG27">
             <Fid>0CXXXXC50266A</Fid>
             <Fid>0CXXXXC50263A</Fid>
             <Fid>0CXXXXC50264A</Fid>
             <Fid>0CXXXXC50265A</Fid>
             <EnabledView>HORIZONTAL</EnabledView>
-            <Layout type="GROUP" wId="FG26_G1">
-                <Layout type="INLINE" wId="FG26_G1_I1">
-                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG26_G1_I1_IG1">
-                        <Field id="0CXXXXC50263A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B15" webLength="2" wId="FG26_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            <Layout type="GROUP" wId="FG27_G1">
+                <Layout type="INLINE" wId="FG27_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG27_G1_I1_IG1">
+                        <Field id="0CXXXXC50263A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B15" webLength="2" wId="FG27_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG26_G1_I1_IG2">
-                        <Field id="0CXXXXC50264A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D15" webLength="4" wId="FG26_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG27_G1_I1_IG2">
+                        <Field id="0CXXXXC50264A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D15" webLength="4" wId="FG27_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG26_G1_I1_IG3">
-                        <Field id="0CXXXXC50265A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E15" webLength="6" wId="FG26_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG27_G1_I1_IG3">
+                        <Field id="0CXXXXC50265A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E15" webLength="6" wId="FG27_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120043" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120042" name="Mezőcsoport" wId="FG27">
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120043" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120042" name="Mezőcsoport" wId="FG28">
             <Fid>0CXXXXC50270A</Fid>
             <Fid>0CXXXXC50267A</Fid>
             <Fid>0CXXXXC50268A</Fid>
             <Fid>0CXXXXC50269A</Fid>
             <EnabledView>HORIZONTAL</EnabledView>
-            <Layout type="GROUP" wId="FG27_G1">
-                <Layout type="INLINE" wId="FG27_G1_I1">
-                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG27_G1_I1_IG1">
-                        <Field id="0CXXXXC50267A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B16" webLength="2" wId="FG27_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            <Layout type="GROUP" wId="FG28_G1">
+                <Layout type="INLINE" wId="FG28_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG28_G1_I1_IG1">
+                        <Field id="0CXXXXC50267A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B16" webLength="2" wId="FG28_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG27_G1_I1_IG2">
-                        <Field id="0CXXXXC50268A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D16" webLength="4" wId="FG27_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG28_G1_I1_IG2">
+                        <Field id="0CXXXXC50268A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D16" webLength="4" wId="FG28_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG27_G1_I1_IG3">
-                        <Field id="0CXXXXC50269A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E16" webLength="6" wId="FG27_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG28_G1_I1_IG3">
+                        <Field id="0CXXXXC50269A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E16" webLength="6" wId="FG28_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120045" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120043" name="Mezőcsoport" wId="FG28">
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120045" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120043" name="Mezőcsoport" wId="FG29">
             <Fid>0CXXXXC50274A</Fid>
             <Fid>0CXXXXC50271A</Fid>
             <Fid>0CXXXXC50272A</Fid>
             <Fid>0CXXXXC50273A</Fid>
             <EnabledView>HORIZONTAL</EnabledView>
-            <Layout type="GROUP" wId="FG28_G1">
-                <Layout type="INLINE" wId="FG28_G1_I1">
-                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG28_G1_I1_IG1">
-                        <Field id="0CXXXXC50271A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B17" webLength="2" wId="FG28_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            <Layout type="GROUP" wId="FG29_G1">
+                <Layout type="INLINE" wId="FG29_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG29_G1_I1_IG1">
+                        <Field id="0CXXXXC50271A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B17" webLength="2" wId="FG29_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG28_G1_I1_IG2">
-                        <Field id="0CXXXXC50272A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D17" webLength="4" wId="FG28_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG29_G1_I1_IG2">
+                        <Field id="0CXXXXC50272A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D17" webLength="4" wId="FG29_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG28_G1_I1_IG3">
-                        <Field id="0CXXXXC50273A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E17" webLength="6" wId="FG28_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG29_G1_I1_IG3">
+                        <Field id="0CXXXXC50273A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E17" webLength="6" wId="FG29_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120046" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120045" name="Mezőcsoport" wId="FG29">
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120046" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120045" name="Mezőcsoport" wId="FG30">
             <Fid>0CXXXXC50278A</Fid>
             <Fid>0CXXXXC50275A</Fid>
             <Fid>0CXXXXC50276A</Fid>
             <Fid>0CXXXXC50277A</Fid>
             <EnabledView>HORIZONTAL</EnabledView>
-            <Layout type="GROUP" wId="FG29_G1">
-                <Layout type="INLINE" wId="FG29_G1_I1">
-                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG29_G1_I1_IG1">
-                        <Field id="0CXXXXC50275A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B18" webLength="2" wId="FG29_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            <Layout type="GROUP" wId="FG30_G1">
+                <Layout type="INLINE" wId="FG30_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG30_G1_I1_IG1">
+                        <Field id="0CXXXXC50275A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B18" webLength="2" wId="FG30_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG29_G1_I1_IG2">
-                        <Field id="0CXXXXC50276A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D18" webLength="4" wId="FG29_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG30_G1_I1_IG2">
+                        <Field id="0CXXXXC50276A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D18" webLength="4" wId="FG30_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG29_G1_I1_IG3">
-                        <Field id="0CXXXXC50277A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E18" webLength="6" wId="FG29_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG30_G1_I1_IG3">
+                        <Field id="0CXXXXC50277A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E18" webLength="6" wId="FG30_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120047" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120046" name="Mezőcsoport" wId="FG30">
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120047" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120046" name="Mezőcsoport" wId="FG31">
             <Fid>0CXXXXC50282A</Fid>
             <Fid>0CXXXXC50279A</Fid>
             <Fid>0CXXXXC50280A</Fid>
             <Fid>0CXXXXC50281A</Fid>
             <EnabledView>HORIZONTAL</EnabledView>
-            <Layout type="GROUP" wId="FG30_G1">
-                <Layout type="INLINE" wId="FG30_G1_I1">
-                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG30_G1_I1_IG1">
-                        <Field id="0CXXXXC50279A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B19" webLength="2" wId="FG30_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            <Layout type="GROUP" wId="FG31_G1">
+                <Layout type="INLINE" wId="FG31_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG31_G1_I1_IG1">
+                        <Field id="0CXXXXC50279A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B19" webLength="2" wId="FG31_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG30_G1_I1_IG2">
-                        <Field id="0CXXXXC50280A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D19" webLength="4" wId="FG30_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG31_G1_I1_IG2">
+                        <Field id="0CXXXXC50280A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D19" webLength="4" wId="FG31_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG30_G1_I1_IG3">
-                        <Field id="0CXXXXC50281A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E19" webLength="6" wId="FG30_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG31_G1_I1_IG3">
+                        <Field id="0CXXXXC50281A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E19" webLength="6" wId="FG31_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120048" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120047" name="Mezőcsoport" wId="FG31">
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120048" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120047" name="Mezőcsoport" wId="FG32">
             <Fid>0CXXXXC50286A</Fid>
             <Fid>0CXXXXC50283A</Fid>
             <Fid>0CXXXXC50284A</Fid>
             <Fid>0CXXXXC50285A</Fid>
             <EnabledView>HORIZONTAL</EnabledView>
-            <Layout type="GROUP" wId="FG31_G1">
-                <Layout type="INLINE" wId="FG31_G1_I1">
-                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG31_G1_I1_IG1">
-                        <Field id="0CXXXXC50283A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B20" webLength="2" wId="FG31_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            <Layout type="GROUP" wId="FG32_G1">
+                <Layout type="INLINE" wId="FG32_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG32_G1_I1_IG1">
+                        <Field id="0CXXXXC50283A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B20" webLength="2" wId="FG32_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG31_G1_I1_IG2">
-                        <Field id="0CXXXXC50284A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D20" webLength="4" wId="FG31_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG32_G1_I1_IG2">
+                        <Field id="0CXXXXC50284A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D20" webLength="4" wId="FG32_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG31_G1_I1_IG3">
-                        <Field id="0CXXXXC50285A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E20" webLength="6" wId="FG31_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG32_G1_I1_IG3">
+                        <Field id="0CXXXXC50285A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E20" webLength="6" wId="FG32_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120049" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120048" name="Mezőcsoport" wId="FG32">
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120049" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120048" name="Mezőcsoport" wId="FG33">
             <Fid>0CXXXXC50290A</Fid>
             <Fid>0CXXXXC50287A</Fid>
             <Fid>0CXXXXC50288A</Fid>
             <Fid>0CXXXXC50289A</Fid>
             <EnabledView>HORIZONTAL</EnabledView>
-            <Layout type="GROUP" wId="FG32_G1">
-                <Layout type="INLINE" wId="FG32_G1_I1">
-                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG32_G1_I1_IG1">
-                        <Field id="0CXXXXC50287A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B21" webLength="2" wId="FG32_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            <Layout type="GROUP" wId="FG33_G1">
+                <Layout type="INLINE" wId="FG33_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG33_G1_I1_IG1">
+                        <Field id="0CXXXXC50287A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B21" webLength="2" wId="FG33_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG32_G1_I1_IG2">
-                        <Field id="0CXXXXC50288A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D21" webLength="4" wId="FG32_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG33_G1_I1_IG2">
+                        <Field id="0CXXXXC50288A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D21" webLength="4" wId="FG33_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG32_G1_I1_IG3">
-                        <Field id="0CXXXXC50289A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E21" webLength="6" wId="FG32_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG33_G1_I1_IG3">
+                        <Field id="0CXXXXC50289A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E21" webLength="6" wId="FG33_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120050" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120049" name="Mezőcsoport" wId="FG33">
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120050" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120049" name="Mezőcsoport" wId="FG34">
             <Fid>0CXXXXC50294A</Fid>
             <Fid>0CXXXXC50291A</Fid>
             <Fid>0CXXXXC50292A</Fid>
             <Fid>0CXXXXC50293A</Fid>
             <EnabledView>HORIZONTAL</EnabledView>
-            <Layout type="GROUP" wId="FG33_G1">
-                <Layout type="INLINE" wId="FG33_G1_I1">
-                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG33_G1_I1_IG1">
-                        <Field id="0CXXXXC50291A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B22" webLength="2" wId="FG33_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            <Layout type="GROUP" wId="FG34_G1">
+                <Layout type="INLINE" wId="FG34_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG34_G1_I1_IG1">
+                        <Field id="0CXXXXC50291A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B22" webLength="2" wId="FG34_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG33_G1_I1_IG2">
-                        <Field id="0CXXXXC50292A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D22" webLength="4" wId="FG33_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG34_G1_I1_IG2">
+                        <Field id="0CXXXXC50292A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D22" webLength="4" wId="FG34_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG33_G1_I1_IG3">
-                        <Field id="0CXXXXC50293A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E22" webLength="6" wId="FG33_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG34_G1_I1_IG3">
+                        <Field id="0CXXXXC50293A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E22" webLength="6" wId="FG34_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120051" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120050" name="Mezőcsoport" wId="FG34">
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120051" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120050" name="Mezőcsoport" wId="FG35">
             <Fid>0CXXXXC50298A</Fid>
             <Fid>0CXXXXC50295A</Fid>
             <Fid>0CXXXXC50296A</Fid>
             <Fid>0CXXXXC50297A</Fid>
             <EnabledView>HORIZONTAL</EnabledView>
-            <Layout type="GROUP" wId="FG34_G1">
-                <Layout type="INLINE" wId="FG34_G1_I1">
-                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG34_G1_I1_IG1">
-                        <Field id="0CXXXXC50295A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B23" webLength="2" wId="FG34_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+            <Layout type="GROUP" wId="FG35_G1">
+                <Layout type="INLINE" wId="FG35_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG35_G1_I1_IG1">
+                        <Field id="0CXXXXC50295A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B23" webLength="2" wId="FG35_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG34_G1_I1_IG2">
-                        <Field id="0CXXXXC50296A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D23" webLength="4" wId="FG34_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG35_G1_I1_IG2">
+                        <Field id="0CXXXXC50296A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D23" webLength="4" wId="FG35_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG34_G1_I1_IG3">
-                        <Field id="0CXXXXC50297A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E23" webLength="6" wId="FG34_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG35_G1_I1_IG3">
+                        <Field id="0CXXXXC50297A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E23" webLength="6" wId="FG35_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
                 </Layout>
             </Layout>
         </FieldGroup>
-        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120024" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120051" name="Mezőcsoport" wId="FG35">
+        <FieldGroup chainId="120022" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="9999" nextId="120024" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120051" name="Mezőcsoport" wId="FG36">
             <Fid>0CXXXXC50302A</Fid>
             <Fid>0CXXXXC50299A</Fid>
             <Fid>0CXXXXC50300A</Fid>
             <Fid>0CXXXXC50301A</Fid>
             <EnabledView>HORIZONTAL</EnabledView>
-            <Layout type="GROUP" wId="FG35_G1">
-                <Layout type="INLINE" wId="FG35_G1_I1">
-                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG35_G1_I1_IG1">
-                        <Field id="0CXXXXC50302A" label="No." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="A24" webLength="4" wId="FG35_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="11" metaType="2"/>
+            <Layout type="GROUP" wId="FG36_G1">
+                <Layout type="INLINE" wId="FG36_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG36_G1_I1_IG1">
+                        <Field id="0CXXXXC50302A" label="No." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="A24" webLength="4" wId="FG36_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="11" metaType="2"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG35_G1_I1_IG2">
-                        <Field id="0CXXXXC50299A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B24" webLength="2" wId="FG35_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG36_G1_I1_IG2">
+                        <Field id="0CXXXXC50299A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="B24" webLength="2" wId="FG36_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="########" maxLength="8" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG35_G1_I1_IG3">
-                        <Field id="0CXXXXC50300A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D24" webLength="4" wId="FG35_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG36_G1_I1_IG3">
+                        <Field id="0CXXXXC50300A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="D24" webLength="4" wId="FG36_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
-                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG35_G1_I1_IG4">
-                        <Field id="0CXXXXC50301A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E24" webLength="6" wId="FG35_G1_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
+                    <Layout fixGrid="false" grid="6" type="INLINE_GROUP" wId="FG36_G1_I1_IG4">
+                        <Field id="0CXXXXC50301A" label="Székhely címe" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="E24" webLength="6" wId="FG36_G1_I1_IG4_F1" calculated="false" default="false" irids="8" maxLength="100" metaType="1"/>
                     </Layout>
                 </Layout>
             </Layout>
@@ -5665,167 +5684,164 @@
         </Menu>
         <Message id="1" msgLevel="warning">
             <CalcId>126</CalcId>
-            <Msg>A Készlet adatok menüpont  kitöltése csak akkor lehetséges, ha az Azonosító adatok menüpontban nem a Törlés - a korábbi jelentés törlése van jelölve. (Hibakód=&lt;126&gt;)</Msg>
+            <CalcId>115</CalcId>
+            <Msg>[Készlet adatok] A Készlet adatok főmenü csak akkor tölthető, ha az Azonosító adatok mezőcsoportban a Törlés - korábbi jelentés törlése mező nem kitöltött! (Hibakód=&lt;M042&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="warning">
             <CalcId>127</CalcId>
-            <Msg>A jogutódláshoz kapcsolódóan együttes jelentést tevő csoport tagjai menüpont  kitöltése csak akkor lehetséges, ha az Azonosító adatok menüpontban az erre vonatkozó rendelkezés jelölve van. (Hibakód=&lt;127&gt;)</Msg>
+            <CalcId>125</CalcId>
+            <Msg>[A jogutódláshoz kapcsolódóan együttes jelentést tevő csoport tagjai] A A jogutódláshoz kapcsolódóan együttes jelentést tevő csoport tagjai főmenüt akkor lehet kitölteni, ha az Azonosító adatok mezőcsoportban az erre vonatkozó együttes jelentésről szóló rendelkezés jelölt!  (Hibakód=&lt;M043&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="fatalerror">
-            <CalcId>101000</CalcId>
+            <CalcId>98</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítás] Az "Adatszolgáltatás típusa"-ként a tervezet és teljesülés mező egyszerre nem jelölhető!  (Hibakód=&lt;M023&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="fatalerror">
-            <CalcId>101001</CalcId>
+            <CalcId>99</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítása] Az "Adatszolgáltatás típusa"-ként a tervezet és teljesülés mező közül egyiket jelölni kell!  (Hibakód=&lt;M024&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="fatalerror">
-            <CalcId>101002</CalcId>
+            <CalcId>113</CalcId>
             <Msg>[Készlet adatok] A "Nyitókészlet összesen rovat" + "Előállított termékek összesen rovat" + "Beszerzett termékek összesen" rovat - "Érétkesítet termékek összesen" rovat eredménye a "Zárókészlet összesen" rovat érékével egyenlőnek kell lennie!  (Hibakód=&lt;M035&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="fatalerror">
-            <CalcId>101003</CalcId>
+            <CalcId>114</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítása] A "Javítás" és "Törlés" mező egyszerre nem tölthető ki!  (Hibakód=&lt;M025&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="fatalerror">
-            <CalcId>101004</CalcId>
+            <CalcId>123</CalcId>
             <Msg>[Azonosító adatok] Ha "A kőolajtermék-előállító, valamint a kőolajtermék-kereskedő átalakulását, egyesülését vagy szétválását követően, a jogelőd(ök) és a jogutódja(i) nevében együttes jelentést teszek, amelynek a Pótlapon felsorolt tagjaitól a jelentésbeküldésére felhatalmazással rendelkezem" mező jelölt , akkor legalább egy "elemet" ki kell tölteni  a "A jogutódláshoz kapcsolódóan együttes jelentést tevő csoport tagjai"mezőcsoportban.  (Hibakód=&lt;M028&gt;)</Msg>
         </Message>
         <Message id="8" msgLevel="fatalerror">
-            <CalcId>101005</CalcId>
-            <CalcId>101006</CalcId>
-            <CalcId>101007</CalcId>
-            <CalcId>101008</CalcId>
-            <CalcId>101009</CalcId>
-            <CalcId>101010</CalcId>
-            <CalcId>101011</CalcId>
-            <CalcId>101012</CalcId>
-            <CalcId>101013</CalcId>
-            <CalcId>101014</CalcId>
-            <CalcId>101015</CalcId>
-            <CalcId>101016</CalcId>
-            <CalcId>101017</CalcId>
-            <CalcId>101018</CalcId>
-            <CalcId>101019</CalcId>
-            <CalcId>101020</CalcId>
-            <CalcId>101021</CalcId>
-            <CalcId>101022</CalcId>
-            <CalcId>101023</CalcId>
-            <CalcId>101024</CalcId>
-            <CalcId>101025</CalcId>
-            <CalcId>101026</CalcId>
-            <CalcId>101027</CalcId>
-            <CalcId>101028</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100022</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100024</CalcId>
             <Msg>[A jogutódláshoz kapcsolódóan együttes jelentést tevő csoport tagjai] A megkezdett "Elem" minden mezőjét ki kell tölteni!  (Hibakód=&lt;M041&gt;)</Msg>
         </Message>
         <Message id="9" msgLevel="warning">
-            <CalcId>101029</CalcId>
+            <CalcId>119</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítása] Az adatszolgáltatás időszakát 2023. év vonatkozásában 2023.02.05. és 2023.12.31. közötti időszakra kell benyújtani, kivéve, ha tevékenységét év közben kezdi meg, vagy fejezi be, mert ebben az esetben a tevékenység kezdő-záró napja az előírt időszaktól eltérhet  (Hibakód=&lt;M026&gt;)</Msg>
         </Message>
         <Message id="10" msgLevel="warning">
-            <CalcId>101030</CalcId>
+            <CalcId>120</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítása] Az adatszolgáltatás időszaka a naptári év vonatkozásában az adott év január 1. és december 31. napja közötti időszakra kell benyújtani, kivéve, ha tevékenységét év közben kezdi meg, vagy fejezi be, mert ebben az esetben a tevékenység kezdő-záró napja az előírt időszaktól eltérhet.  (Hibakód=&lt;M027&gt;)</Msg>
         </Message>
         <Message id="11" msgLevel="error">
-            <CalcId>101031</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
+            <CalcId>100025</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100027</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
-        <Message id="12" msgLevel="warning">
-            <CalcId>115</CalcId>
-            <CalcId>125</CalcId>
-            <Msg>(Hibakód=&lt;m006&gt;)</Msg>
-        </Message>
-        <Message id="13" msgLevel="fatalerror">
+        <Message id="12" msgLevel="fatalerror">
             <CalcId>89</CalcId>
             <Msg>[Azonosító Adatok]  Az "Adószáma" mező kötelezően kitöltendő!  (Hibakód=&lt;M003&gt;)</Msg>
         </Message>
-        <Message id="14" msgLevel="fatalerror">
+        <Message id="13" msgLevel="fatalerror">
             <CalcId>35</CalcId>
             <Msg>[Azonosító Adatok] Hibás az Adószáma!  (Hibakód=&lt;M004&gt;)</Msg>
         </Message>
-        <Message id="15" msgLevel="fatalerror">
+        <Message id="14" msgLevel="fatalerror">
             <CalcId>90</CalcId>
             <Msg>[Azonosító Adatok]  A "Közösségi adószáma" mező kötelezően kitöltendő!  (Hibakód=&lt;M011&gt;)</Msg>
         </Message>
-        <Message id="16" msgLevel="fatalerror">
+        <Message id="15" msgLevel="fatalerror">
             <CalcId>91</CalcId>
             <Msg>[Azonosító Adatok] Hibás a Közösségi adószáma!  (Hibakód=&lt;M012&gt;)</Msg>
         </Message>
-        <Message id="17" msgLevel="fatalerror">
+        <Message id="16" msgLevel="fatalerror">
             <CalcId>81</CalcId>
             <Msg>[Azonosító adatok] A "Neve" mező kötelezően kitöltendő!  (Hibakód=&lt;M005&gt;)</Msg>
         </Message>
-        <Message id="18" msgLevel="fatalerror">
+        <Message id="17" msgLevel="fatalerror">
             <CalcId>82</CalcId>
             <Msg>[Azonosító adatok] A székhely adatainak megadásakor az irányítószám mezőt kötelező kitölteni!  (Hibakód=&lt;M006&gt;)</Msg>
         </Message>
-        <Message id="19" msgLevel="fatalerror">
+        <Message id="18" msgLevel="fatalerror">
             <CalcId>83</CalcId>
             <Msg>[Azonosító adatok] A székhely adatainak megadásakor a város/község mezőt kötelező kitölteni!  (Hibakód=&lt;M007&gt;)</Msg>
         </Message>
-        <Message id="20" msgLevel="fatalerror">
+        <Message id="19" msgLevel="fatalerror">
             <CalcId>84</CalcId>
             <Msg>[Azonosító adatok] A székhely adatainak megadásakor a közterület neve mezőt kötelező kitölteni!  (Hibakód=&lt;M008&gt;)</Msg>
         </Message>
-        <Message id="21" msgLevel="fatalerror">
+        <Message id="20" msgLevel="fatalerror">
             <CalcId>85</CalcId>
             <Msg>[Azonosító adatok] A székhely adatainak megadásakor a közterület jellege mezőt kötelező kitölteni!  (Hibakód=&lt;M009&gt;)</Msg>
         </Message>
-        <Message id="22" msgLevel="fatalerror">
+        <Message id="21" msgLevel="fatalerror">
             <CalcId>86</CalcId>
             <Msg>[Azonosító adatok] A székhely adatainak megadásakor a házszám mezőt kötelező kitölteni!  (Hibakód=&lt;M010&gt;)</Msg>
         </Message>
-        <Message id="23" msgLevel="fatalerror">
+        <Message id="22" msgLevel="fatalerror">
             <CalcId>92</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítása] Az "Adatszolgáltatás időszaka" dátum mező kezdő értéke kötelezően kitöltendő!  (Hibakód=&lt;M015&gt;)</Msg>
         </Message>
-        <Message id="24" msgLevel="fatalerror">
+        <Message id="23" msgLevel="fatalerror">
             <CalcId>94</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítása] Hibás az "Adatszolgáltatás időszaka" dátum mező kezdő értéke!   (Hibakód=&lt;M016&gt;)</Msg>
         </Message>
-        <Message id="25" msgLevel="fatalerror">
+        <Message id="24" msgLevel="fatalerror">
             <CalcId>117</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítása] Az "Adatszolgáltatás időszaka" dátum mező kezdő értéke nagyobb vagy egyenlő lehet, mint 2023.02.05.!  (Hibakód=&lt;M017&gt;)</Msg>
         </Message>
-        <Message id="26" msgLevel="fatalerror">
+        <Message id="25" msgLevel="fatalerror">
             <CalcId>93</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítása] Az "Adatszolgáltatás időszaka" dátum mező záró értékét ki kell tölteni!  (Hibakód=&lt;M018&gt;)</Msg>
         </Message>
-        <Message id="27" msgLevel="fatalerror">
+        <Message id="26" msgLevel="fatalerror">
             <CalcId>95</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítása] Hibás az "Adatszolgáltatás időszaka" dátum mező záró értéke!  (Hibakód=&lt;M019&gt;)</Msg>
         </Message>
-        <Message id="28" msgLevel="fatalerror">
+        <Message id="27" msgLevel="fatalerror">
             <CalcId>96</CalcId>
             <Msg>[Azponosító adatok/Adatszolgátatás azonosítása] Az "Adatszolgáltatás időszaka" dátum mező kitöltésekor a kezdő értéknek kiesebb vagy egyenlőnek kell lennie, mint a záró érték!  (Hibakód=&lt;M020&gt;)</Msg>
         </Message>
-        <Message id="29" msgLevel="fatalerror">
+        <Message id="28" msgLevel="fatalerror">
             <CalcId>97</CalcId>
             <Msg>Azonosító adatok/Adatszolgáltatás azonosítása] Az "Adatszolgáltatás időszaka" dátum mező kezdő és záró értéke kitöltésekor, a kezdő érték évének egyenlőnek kell lennie a záró év értékkel!  (Hibakód=&lt;M021&gt;)</Msg>
         </Message>
-        <Message id="30" msgLevel="fatalerror">
+        <Message id="29" msgLevel="fatalerror">
             <CalcId>118</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítása] Az "Adatszolgáltatás időszaka" dátum mező záró értéke nagyobb vagy egyenlő lehet, mint 2023.02.05.!  (Hibakód=&lt;M022&gt;)</Msg>
         </Message>
-        <Message id="31" msgLevel="fatalerror">
+        <Message id="30" msgLevel="fatalerror">
             <CalcId>116</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítása]  Ha a "Javítás" vagy "Törlés" mező kitöltött, akkor a "Hivatkozott ügyszám" mezőnek kitöltöttnek kell lennie!  (Hibakód=&lt;M013&gt;)</Msg>
         </Message>
-        <Message id="32" msgLevel="fatalerror">
+        <Message id="31" msgLevel="fatalerror">
             <CalcId>32</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítása] Hibás a Hivatkozott ügyszám.  (Hibakód=&lt;M014&gt;)</Msg>
         </Message>
-        <Message id="33" msgLevel="fatalerror">
+        <Message id="32" msgLevel="fatalerror">
             <CalcId>31</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítása] Hibás a bejentő azonosító!  (Hibakód=&lt;M001&gt;)</Msg>
         </Message>
-        <Message id="34" msgLevel="fatalerror">
+        <Message id="33" msgLevel="fatalerror">
             <CalcId>87</CalcId>
             <Msg>[Azonosító adatok/Adatszolgáltatás azonosítása] A "Bejelentő azonosító" mező kötelezően kitöltendő!  (Hibakód=&lt;M002&gt;)</Msg>
         </Message>
-        <Message id="35" msgLevel="fatalerror">
+        <Message id="34" msgLevel="fatalerror">
             <CalcId>103</CalcId>
             <Msg>[Készlet adatok] Az "Alkalmazott mértékegység" mezőnek kitöltöttnek kell lennie!  (Hibakód=&lt;M034&gt;)</Msg>
         </Message>
@@ -5841,6 +5857,7 @@
         <SearchFieldGroupId>120020</SearchFieldGroupId>
         <SearchFieldGroupId>120056</SearchFieldGroupId>
         <SearchFieldGroupId>120058</SearchFieldGroupId>
+        <SearchFieldGroupId>120024</SearchFieldGroupId>
         <SearchFieldGroupId>120024</SearchFieldGroupId>
         <SearchFieldGroupId>120024</SearchFieldGroupId>
         <SearchFieldGroupId>120024</SearchFieldGroupId>
